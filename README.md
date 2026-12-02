@@ -1,6 +1,6 @@
 # Quick Attribute Price Update
 
-Version 3.0.3 · Zen Cart 1.5.8a through 3.0.0 · PHP 7.4 through 8.5 · GPL v2 · by My Zen Cart Host (dbltoe)
+Version 3.0.3 · Zen Cart 1.5.8a through 3.0.0 · PHP 7.4 through 8.5 · GPL v2 · by myZenCartZone.com (dbltoe)
 
 Quick Attribute Price Update adds **Catalog > Quick Attribute Price Update** to your admin. Find the attribute prices you want across all your products, change them right in the table, and save every change with one button. Zen Cart's own Attributes Controller edits one attribute of one product at a time; this page shows every product that uses, say, *Size: 1 inch*, with its price, on one screen. No core files are changed, and there are no settings to set.
 

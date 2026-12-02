@@ -60,7 +60,7 @@ return [
         . 'or by name or model, then change prefixes, prices and one-time prices in one table and save them '
         . 'all at once. Every product touched gets its storefront price sort refreshed. No core files are changed.'
         . $qapuLinks,
-    'pluginAuthor' => 'My Zen Cart Host (dbltoe)',
+    'pluginAuthor' => 'myZenCartZone.com (dbltoe)',
     // The Plugins Library ID (the number after "vb" in the listing URL); 0 until
     // the Library assigns one.
     'pluginId' => 0,
