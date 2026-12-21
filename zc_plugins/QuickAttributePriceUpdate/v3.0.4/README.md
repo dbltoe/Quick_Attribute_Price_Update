@@ -1,6 +1,6 @@
 # Quick Attribute Price Update
 
-Version 3.0.3 · Zen Cart 1.5.8a through 3.0.0 · PHP 7.4 through 8.5 · GPL v2 · by myZenCartZone.com (dbltoe)
+Version 3.0.4 · Zen Cart 1.5.8a through 3.0.0 · PHP 7.4 through 8.5 · GPL v2 · by myZenCartZone.com (dbltoe)
 
 Quick Attribute Price Update adds **Catalog > Quick Attribute Price Update** to your admin. Find the attribute prices you want across all your products, change them right in the table, and save every change with one button. Zen Cart's own Attributes Controller edits one attribute of one product at a time; this page shows every product that uses, say, *Size: 1 inch*, with its price, on one screen. No core files are changed, and there are no settings to set.
 
@@ -20,7 +20,7 @@ Quick Attribute Price Update adds **Catalog > Quick Attribute Price Update** to 
 
 ## Install
 
-1. Unzip the package. Copy the `zc_plugins/QuickAttributePriceUpdate` folder into your store's `zc_plugins/` folder, so you have `zc_plugins/QuickAttributePriceUpdate/v3.0.3/manifest.php`.
+1. Unzip the package. Copy the `zc_plugins/QuickAttributePriceUpdate` folder into your store's `zc_plugins/` folder, so you have `zc_plugins/QuickAttributePriceUpdate/v3.0.4/manifest.php`.
 2. In your admin, go to **Modules > Plugin Manager**, select **Quick Attribute Price Update** and click **Install**.
 3. Open **Catalog > Quick Attribute Price Update**.
 
@@ -74,7 +74,7 @@ This plugin is free. If it has saved you time or money, a donation is always wel
 
 ## Changelog
 
-See `CHANGELOG.md`. Version 3.0.3 replaces readme.html with this guide, opened from the ReadMe button in Plugin Manager.
+See `CHANGELOG.md`. Version 3.0.4 adds Zen Cart 2.0.2, 2.1.1 and 2.2.3 to the manifest's list of supported versions. Version 3.0.3 replaces readme.html with this guide, opened from the ReadMe button in Plugin Manager.
 
 ## License
 

@@ -52,7 +52,7 @@ $qapuLinks =
     . '</div>';
 
 return [
-    'pluginVersion' => 'v3.0.3',
+    'pluginVersion' => 'v3.0.4',
     'pluginName' => 'Quick Attribute Price Update',
     'pluginDescription' =>
         'Adds Catalog > Quick Attribute Price Update: find attribute prices across products by product ID '
@@ -63,8 +63,8 @@ return [
     'pluginAuthor' => 'myZenCartZone.com (dbltoe)',
     // The Plugins Library ID (the number after "vb" in the listing URL); 0 until
     // the Library assigns one.
-    'pluginId' => 0,
-    'zcVersions' => ['v1.5.8', 'v2.0.0', 'v2.1.0', 'v2.2.0', 'v2.3.0', 'v3.0.0'],
+    'pluginId' => 3012,
+    'zcVersions' => ['v1.5.8', 'v2.0.0', 'v2.0.1', 'v2.0.2', 'v2.1.0', 'v2.1.1', 'v2.2.0', 'v2.2.1', 'v2.2.2', 'v2.2.3', 'v2.3.0', 'v3.0.0'],
     'changelog' => 'changelog.txt',
     'github_repo' => $qapuGithubUrl,
     'pluginGroups' => [],

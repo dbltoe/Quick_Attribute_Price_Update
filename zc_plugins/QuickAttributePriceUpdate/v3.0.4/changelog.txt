@@ -1,5 +1,11 @@
 Quick Attribute Price Update -- changelog
 
+v3.0.4 (2026-12-20)
+  - Tested on Zen Cart 2.0.2, 2.1.1 and 2.2.3, which are now in the
+    manifest's list of supported versions.
+  - The manifest now carries the plugin's Plugins Library ID, so Plugin
+    Manager can show when a newer version is available.
+
 v3.0.3 (2026-12-02)
   - readme.html is replaced by README.md. The ReadMe button in Plugin
     Manager opens it inside the admin, for superusers only, in its own

@@ -1,5 +1,12 @@
 # Changelog
 
+## v3.0.4 — 2026-12-20
+
+- Tested on Zen Cart 2.0.2, 2.1.1 and 2.2.3, which are now in the manifest's list of supported versions.
+- The manifest now carries the plugin's Plugins Library ID, so Plugin Manager can show when a newer version is available.
+
+Upgrading: put the v3.0.4 folder beside the old one and click **Upgrade** in Modules > Plugin Manager.
+
 ## v3.0.3 — 2026-12-02
 
 - **readme.html is replaced by README.md.** The ReadMe button in Plugin Manager opens it inside the admin, for superusers only, in its own window (`index.php?cmd=quick_attribute_price_update_readme`); it is no longer a public file under `zc_plugins/`. The same README.md is at the root of the download.
